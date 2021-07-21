@@ -8,6 +8,8 @@
 [[Live | DevOps Nights #7] AKS: Networking avançado e melhores práticas](https://www.youtube.com/watch?v=2dyNh8gVenE) <br>
 [Terraform e AKS: Como criar o seu cluster Kubernetes de forma rápida'](https://www.youtube.com/watch?v=fDo-TmvpwbM) <br>
 
+Associado a [DevOps Geral](https://github.com/Wanderson304/DevOps-Geral/wiki/3.-Kubernetes) <br>
+
 **Outros**
 
 []() <br>
