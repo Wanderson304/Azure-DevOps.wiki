@@ -1,3 +1,8 @@
+
+**Formação**
+
+[Doc Azure DevOps Labs](https://azuredevopslabs.com/) <br>
+
 **Formação**
 
 [Learn Terraform v0.13 v0.14 v0.15 on Azure DevOps Automation](https://www.udemy.com/course/infrastructure-as-code-in-terraform-azure-devops-on-azure/) <br>
