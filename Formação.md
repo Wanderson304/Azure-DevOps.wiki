@@ -5,6 +5,7 @@
 
 **Formação**
 
+0 - [Introdução ao Azure DevOps](https://www.youtube.com/watch?v=aYZs7J-5KtI) <br>
 1 - [Terraform no Azure - Infraestrutura como Código e DevOps](https://www.udemy.com/course/azureinfraestrutura/) <br>
 2 - [Azure Pipelines - CI/CD, Docker e Kubernetes no Azure DevOps](https://www.udemy.com/course/azurepipelines/) <br>
 3 - [Azure DevOps - Integração Contínua e Entrega Contínua](https://www.udemy.com/course/azuredevops/) <br>
