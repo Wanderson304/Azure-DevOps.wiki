@@ -12,7 +12,7 @@
 4 - [Azure Boards : Gerenciamento de Projetos com Azure DevOps](https://www.udemy.com/course/azureboards/) <br>
 5 - [Learn Terraform v0.13 v0.14 v0.15 on Azure DevOps Automation](https://www.udemy.com/course/infrastructure-as-code-in-terraform-azure-devops-on-azure/) <br>
 
-
+Associado a [DevOps Geral](https://github.com/Wanderson304/DevOps-Geral/wiki) <br>
 **Outros**
 
 0 - [Azure Devops](https://www.youtube.com/watch?v=x8jGCPlp8N8&list=PLU3UD_RM_1AZLs5iiopDXeEZQGOINWgoa) <br>
