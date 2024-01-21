@@ -14,6 +14,7 @@
 6 - [Azure DevOps com AWS Elastic Beanstalk](https://blog.cloudopian.com/blog/azure-devops-with-aws-elastic-beanstalk/) <br>
 
 Associado a [DevOps Geral](https://github.com/Wanderson304/DevOps-Geral/wiki) <br>
+
 **Outros**
 
 0 - [Azure Devops](https://www.youtube.com/watch?v=x8jGCPlp8N8&list=PLU3UD_RM_1AZLs5iiopDXeEZQGOINWgoa) <br>
