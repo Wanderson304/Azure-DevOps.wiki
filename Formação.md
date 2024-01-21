@@ -11,6 +11,7 @@
 3 - [Azure DevOps - Integração Contínua e Entrega Contínua](https://www.udemy.com/course/azuredevops/) <br>
 4 - [Azure Boards : Gerenciamento de Projetos com Azure DevOps](https://www.udemy.com/course/azureboards/) <br>
 5 - [Learn Terraform v0.13 v0.14 v0.15 on Azure DevOps Automation](https://www.udemy.com/course/infrastructure-as-code-in-terraform-azure-devops-on-azure/) <br>
+6 - [Azure DevOps com AWS Elastic Beanstalk](https://blog.cloudopian.com/blog/azure-devops-with-aws-elastic-beanstalk/) <br>
 
 Associado a [DevOps Geral](https://github.com/Wanderson304/DevOps-Geral/wiki) <br>
 **Outros**
