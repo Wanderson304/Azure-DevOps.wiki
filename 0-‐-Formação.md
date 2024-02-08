@@ -4,7 +4,7 @@
 [Doc Azure DevOps Labs](https://azuredevopslabs.com/) <br>
 
 Associado a [DevOps Geral](https://github.com/Wanderson304/DevOps-Geral/wiki) <br>
-Associado a [DevOps/Terraform](https://github.com/Wanderson304/DevOps-Geral/wiki/1.2-Terraform**) <br>
+Associado a [DevOps/Terraform/Azure](https://github.com/Wanderson304/DevOps-Geral/wiki/1.2-Terraform**) <br>
 Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/9.6-Azure-Poweshell) <br>
 
 **Formação**
