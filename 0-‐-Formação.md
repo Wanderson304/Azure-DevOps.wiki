@@ -3,6 +3,10 @@
 
 [Doc Azure DevOps Labs](https://azuredevopslabs.com/) <br>
 
+Associado a [DevOps Geral](https://github.com/Wanderson304/DevOps-Geral/wiki) <br>
+Associado a [DevOps/Terraform](https://github.com/Wanderson304/DevOps-Geral/wiki/1.2-Terraform**) <br>
+Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/9.6-Azure-Poweshell) <br>
+
 **Formação**
 
 0 - [Introdução ao Azure DevOps](https://www.youtube.com/watch?v=aYZs7J-5KtI) <br>
@@ -12,8 +16,6 @@
 4 - [Azure Boards : Gerenciamento de Projetos com Azure DevOps](https://www.udemy.com/course/azureboards/) <br>
 5 - [Learn Terraform v0.13 v0.14 v0.15 on Azure DevOps Automation](https://www.udemy.com/course/infrastructure-as-code-in-terraform-azure-devops-on-azure/) <br>
 6 - [Azure DevOps com AWS Elastic Beanstalk](https://blog.cloudopian.com/blog/azure-devops-with-aws-elastic-beanstalk/) <br>
-
-Associado a [DevOps Geral](https://github.com/Wanderson304/DevOps-Geral/wiki) <br>
 
 **Outros**
 
