@@ -7,7 +7,7 @@ Exame AZ-400: Designing and Implementing Microsoft DevOps Solutions
 
 [Microsoft Azure DevOps Solutions [Exam AZ-400] Full Course](https://www.youtube.com/watch?v=2HlRaIPo4W8) <br>
 [AZ-400 Designing and Implementing DevOps Certification](https://www.udemy.com/course/azure100/) <br>
-[Plano de carreira do Engenheiro de DevOps](https://learn.microsoft.com/pt-br/collections/r4pefy6zw0r80o#edit-section-nejnipm8dq57yn) - [[OFICIAK MICROSOFT]] <br>
+[Plano de carreira do Engenheiro de DevOps](https://learn.microsoft.com/pt-br/collections/r4pefy6zw0r80o#edit-section-nejnipm8dq57yn) - [[OFICIAL MICROSOFT]] <br>
 
 **Testes** 
 
