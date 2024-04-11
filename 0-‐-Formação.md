@@ -15,7 +15,11 @@ Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/
 1.2 - [Como funciona o Azure DevOps](https://www.youtube.com/watch?v=b8BVlK5HIJQ) <br>
 1.3 - [MasterClass Azure DevOps | Testes Automatizados - Gratuito + Certificado](https://www.youtube.com/watch?v=TnT-I7gW_2E) <br>
 1.4 - [Azure DevOps: dicas, truques e novidades](https://www.youtube.com/watch?v=J8xXmC84lvI&list=PL1FNyHZz1VQEfSxPCrXh41E3DgHUI0BoP) <br>
+1.4 - [Como criar CI/CD com Azure Pipelines e Azure App Service](https://www.youtube.com/watch?v=obcpqS3L2x4) <br>
 1.5 - [Introdução ao Azure DevOps](https://learn.microsoft.com/pt-br/training/paths/evolve-your-devops-practices/) <br>
+1.6 - [How to Create a CI/CD PIPELINE in Azure Devops Using Azure Pipelines! (CI/CD YAML Tutorial)](https://www.youtube.com/watch?v=0qANFAN2HPw) <br>
+1.7 - [Azure CI CD Pipeline Project | End to End Azure Project | CI CD on Azure | End to End Azure DevOps](https://www.youtube.com/watch?v=OyZKpEAYDBs) <br>
+1.8 - [Azure DevOps Project from Scratch | End to End Azure Project | Complete Azure DevOps Project](https://www.youtube.com/watch?v=wxsYA_NB8os) <br>
 
 2.0 - [Terraform no Azure - Infraestrutura como Código e DevOps](https://www.udemy.com/course/terraformazure/?utm_source=adwords-intl&utm_medium=udemyads&utm_campaign=LongTail_new_la.PT_cc.BR&utm_content=deal4584&utm_term=_._ag_118044111482_._kw__._ad_658167640796_._de_m_._dm__._pl__._ti_dsa-1131315795588_._li_1001773_._pd__._&gad_source=1&gclid=EAIaIQobChMI1r7mpIyHhAMVpldIAB3PjAu3EAAYAiAAEgKcX_D_BwE) <br>
 
