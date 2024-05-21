@@ -22,4 +22,4 @@ Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki/00-%E2%
 
 [serie de Dicas de Kubernets no Azure](https://www.youtube.com/watch?v=uYStK_w2yTc&list=PLAbYWcQD84aPfGZNaf8Pa35eGy_ywcR7V) <br>
 [Access and identity options for Azure Kubernetes Service (AKS)](https://docs.microsoft.com/en-us/azure/aks/concepts-identity) <br>
-[]() <br>
+[Usar o provedor do Azure Key Vault para o Driver CSI do Armazenamento de Segredos em um cluster do Serviço de Kubernetes do Azure (AKS)](https://learn.microsoft.com/pt-br/azure/aks/csi-secrets-store-driver) <br>
