@@ -18,6 +18,13 @@ Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki/00-%E2%
 [Bootcamp: Microserviços, Docker, Kubernetes, Jenkins e Helm](https://www.udemy.com/course/devopsbootcamp/) <br>
 [How to Create a Kubernetes Cluster in Azure? | Kubernetes tutorial for beginners]() <br>
 
+Az AKS (CLI)
+
+[Doc Az AKS](https://learn.microsoft.com/pt-br/cli/azure/aks?view=azure-cli-latest) <br>
+
+[AKS Comandos de CLI](https://wilsonsantosnet.medium.com/aks-comandos-de-cli-92eb12e4dc49) <br>
+[Create Azure AKS Cluster using AZ AKS CLI](https://stacksimplify.com/azure-aks/create-aks-cluster-using-az-aks-cli/) <br>
+
 **Outros**
 
 [serie de Dicas de Kubernets no Azure](https://www.youtube.com/watch?v=uYStK_w2yTc&list=PLAbYWcQD84aPfGZNaf8Pa35eGy_ywcR7V) <br>
