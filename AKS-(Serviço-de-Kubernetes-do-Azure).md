@@ -16,7 +16,7 @@ Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki/00-%E2%
 [Microservices Deployment to Azure Kubernetes Services (AKS)](https://www.youtube.com/watch?v=zg1T72SO-6g) <br>
 [Orquestração de Containers com Kubernetes](https://www.udemy.com/course/orquestracao-de-containers-com-kubernetes/) <br>
 [Bootcamp: Microserviços, Docker, Kubernetes, Jenkins e Helm](https://www.udemy.com/course/devopsbootcamp/) <br>
-[How to Create a Kubernetes Cluster in Azure? | Kubernetes tutorial for beginners]() <br>
+[Azure Kubernetes Service with Azure DevOps and Terraform](https://links.stacksimplify.com/azure-aks)[¶](https://stacksimplify.com/azure-aks/azure-kubernetes-service-introduction/#azure-kubernetes-service-with-azure-devops-and-terraform) - [[TOP]]<br>
 
 Az AKS (CLI)
 
