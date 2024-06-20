@@ -9,6 +9,7 @@ Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki/00-%E2%
 [[Live | DevOps Nights #7] AKS: Networking avançado e melhores práticas](https://www.youtube.com/watch?v=2dyNh8gVenE) <br>
 [Terraform e AKS: Como criar o seu cluster Kubernetes de forma rápida'](https://www.youtube.com/watch?v=fDo-TmvpwbM) <br>
 
+[[Azure Kubernetes Service with Azure DevOps](https://links.stacksimplify.com/azure-aks)](https://stacksimplify.com/azure-aks/azure-kubernetes-service-introduction/) - [[Maratonar]]<br>
 [Aquecimento da Semana KubeDev 2.0](https://www.youtube.com/watch?v=0V_zGIEqIBc&list=PLZfrXScDmaiPwFQvY4JnPZkgC3NmqxFLX) <br>
 [Como gerenciar ambientes no Kubernetes](https://www.youtube.com/watch?v=i2CRe__MkQU) <br>
 [Azure na Prática Gratuito #6 - Kubernetes na Nuvem](https://www.youtube.com/watch?v=Qwy4lNIicfo) <br>
