@@ -18,7 +18,7 @@ Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/
 
 0.1 - [Curso Azure DevOps - Parte 1](https://www.youtube.com/watch?v=Gwb6_hEXiJA&list=PLMFPOLE2cW1yi5go2quxxm1Qiq0w4edy6) - OK <br>
 0.2 - [Curso Azure DevOps - Parte 2](https://www.youtube.com/watch?v=1qoMh6qwoA0&list=PLMFPOLE2cW1wnTDZlSbA1cPOrRhSmW-Aq) - OK <br>
-0.3 - [Curso Azure DevOps - Parte 3](https://www.youtube.com/watch?v=8tyFhaBD0Nw&list=PLMFPOLE2cW1wc2MD_XLpE7kH_f6NMRvNr) - ... <br>
+0.3 - [Curso Azure DevOps - Parte 3](https://www.youtube.com/watch?v=8tyFhaBD0Nw&list=PLMFPOLE2cW1wc2MD_XLpE7kH_f6NMRvNr) - Aula 02 - ... <br>
 0.4 - [Curso Azure DevOps - Parte 4](https://www.youtube.com/watch?v=C3ECKs7_gCo&list=PLMFPOLE2cW1wFMbx61ibrmAuklaHmgCRC) <br>
 
 1.1 - [Introdução ao Azure DevOps](https://www.youtube.com/watch?v=aYZs7J-5KtI) <br>
