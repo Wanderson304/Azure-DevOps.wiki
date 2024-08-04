@@ -5,6 +5,8 @@
 [Doc Azure DevOps](https://learn.microsoft.com/pt-br/azure/devops/?view=azure-devops) - [[Painel Geral]] <br>
 [Doc Azure DevOps Labs](https://azuredevopslabs.com/) <br>
 
+**Obs:** [[use a conta da faculdade uninove para acessar o Portal Azure DevOps]] <br>
+
 Associado a [DevOps Geral](https://github.com/Wanderson304/DevOps-Geral/wiki) <br>
 Associado a [DevOps/Terraform/Azure](https://github.com/Wanderson304/DevOps-Geral/wiki/1.2-Terraform**) <br>
 Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/9.6-Azure-Poweshell) <br>
