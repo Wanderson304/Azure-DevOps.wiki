@@ -43,6 +43,7 @@ Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/
 
 **Outros**
 
+0 - [Solicitar Minutos do Azure DevOPs](https://aka.ms/azpipelines-parallelism-request) - [[TOP]]<br>
 0 - [Grupo de DevOps de Azure no telegram](https://t.me/azuredevopspro) <br>
 0 - [Azure Devops](https://www.youtube.com/watch?v=x8jGCPlp8N8&list=PLU3UD_RM_1AZLs5iiopDXeEZQGOINWgoa) <br>
 1 - [AZURE DEVOPS ](https://www.youtube.com/watch?v=Ky0CT5XwuTY&list=PLT1MbqkRlIkE-1G-khGMulUDoJBUuqPwY) <br>
