@@ -10,6 +10,7 @@
 [Finops em Azure SQL - Osanam e Leonardo](https://www.youtube.com/watch?v=zrMkI9S5s7U) <br>
 [Desafio Cloud FinOps](https://learn.microsoft.com/pt-br/collections/0168b30k4o4z?WT.mc_id=cloudskillschallenge_f7e67fcc-7c01-4128-b3d6-08379b742683) - Desafio termina em Julho/2023 <br>
 
+Associado a [DevOps](https://github.com/Wanderson304/DevOps-Geral/wiki/0.-Treinamentos**)<br>
 Associado a [Cloud8](https://github.com/Wanderson304/Cloud8/wiki/Treinamentos) <br>
 Associado a [Gerenciamento de Custos do Azure](https://github.com/Wanderson304/Azure-Geral/wiki/0.0-Gerenciamento-de-Custos-do-Azure) <br>
 
