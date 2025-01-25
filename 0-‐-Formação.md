@@ -40,6 +40,7 @@ Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/
 5 - [Learn Terraform v0.13 v0.14 v0.15 on Azure DevOps Automation](https://www.udemy.com/course/infrastructure-as-code-in-terraform-azure-devops-on-azure/) <br>
 6 - [Azure DevOps com AWS Elastic Beanstalk](https://blog.cloudopian.com/blog/azure-devops-with-aws-elastic-beanstalk/) <br>
 7 - [Microsoft Certified: Azure Developer Associate](https://learn.microsoft.com/pt-br/credentials/certifications/azure-developer/) - [[Almenta seu XP para o exame AZ-400]] <br>
+8 - [Azure Boards : Gerenciamento de Projetos com Azure DevOps](https://www.udemy.com/course/azureboards/?couponCode=KEEPLEARNINGBR) <br>
 
 **Outros**
 
