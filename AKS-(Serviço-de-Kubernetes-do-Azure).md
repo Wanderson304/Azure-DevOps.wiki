@@ -8,6 +8,7 @@ Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki/00-%E2%
 [Conceitos de Azure Kubernetes Services (AKS) ](https://www.youtube.com/watch?v=T5b2XgFZXxA) <br>
 [[Live | DevOps Nights #7] AKS: Networking avançado e melhores práticas](https://www.youtube.com/watch?v=2dyNh8gVenE) <br>
 [Terraform e AKS: Como criar o seu cluster Kubernetes de forma rápida'](https://www.youtube.com/watch?v=fDo-TmvpwbM) <br>
+[Como executar containers com serviços Azure](https://www.youtube.com/watch?v=hn9kmGSWJUQ) <br>
 
 [Azure Kubernetes Service](https://stacksimplify.com/azure-aks/azure-kubernetes-service-introduction/) <br>
 [Azure Kubernetes Service with Azure DevOps](https://links.stacksimplify.com/azure-aks)- [[Maratonar]]<br>
