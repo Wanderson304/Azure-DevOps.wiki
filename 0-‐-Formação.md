@@ -31,6 +31,7 @@ Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/
 1.8 - [Azure DevOps Project from Scratch | End to End Azure Project | Complete Azure DevOps Project](https://www.youtube.com/watch?v=wxsYA_NB8os) <br>
 2.0 - [Terraform no Azure - Infraestrutura como Código e DevOps](https://www.udemy.com/course/terraformazure/?utm_source=adwords-intl&utm_medium=udemyads&utm_campaign=LongTail_new_la.PT_cc.BR&utm_content=deal4584&utm_term=_._ag_118044111482_._kw__._ad_658167640796_._de_m_._dm__._pl__._ti_dsa-1131315795588_._li_1001773_._pd__._&gad_source=1&gclid=EAIaIQobChMI1r7mpIyHhAMVpldIAB3PjAu3EAAYAiAAEgKcX_D_BwE) <br>
 
+2.0 - [Designing and Implementing Microsoft DevOps solutions](https://learn.microsoft.com/pt-br/training/courses/az-400t00) - [[Maratonar]]<br>
 2.1 - [Treinamento para Engenheiros de DevOps](https://learn.microsoft.com/pt-br/training/career-paths/devops-engineer) <br>
 2.2 - [Azure Pipelines - CI/CD, Docker e Kubernetes no Azure DevOps](https://www.udemy.com/course/azurepipelines/) <br>
 3 - [Azure DevOps - Integração Contínua e Entrega Contínua](https://www.udemy.com/course/azuredevops/) <br>
