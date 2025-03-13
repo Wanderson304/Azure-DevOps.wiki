@@ -22,6 +22,7 @@ Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki/00-%E2%
 [Bootcamp: Microserviços, Docker, Kubernetes, Jenkins e Helm](https://www.udemy.com/course/devopsbootcamp/) <br>
 [Azure Kubernetes Service with Azure DevOps and Terraform](https://links.stacksimplify.com/azure-aks)[¶](https://stacksimplify.com/azure-aks/azure-kubernetes-service-introduction/#azure-kubernetes-service-with-azure-devops-and-terraform) - [[TOP]]<br>
 [Azure Kubernetes Service - Orquestração de Containers no AKS - 2024](https://www.udemy.com/course/aks-azure-kubernetes-service/?couponCode=KEEPLEARNINGBR) <br>
+[Advanced Azure Kubernetes Service (AKS) Features Made Easy](https://www.udemy.com/course/advanced-azure-kubernetes-service-aks-features-made-easy/?couponCode=ST17MT31325G3) <br>
 
 Az AKS (CLI)
 
