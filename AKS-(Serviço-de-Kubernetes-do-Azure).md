@@ -4,7 +4,7 @@
 
 Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 
-[Microsoft Azure - Como criar um AKS - Azure Kubernetes Services no portal ou Azure CLI.](https://www.youtube.com/watch?v=eC-z9uFRKhY&t=1s) - 00:20:00<br>
+[Microsoft Azure - Como criar um AKS - Azure Kubernetes Services no portal ou Azure CLI.](https://www.youtube.com/watch?v=eC-z9uFRKhY&t=1s) - 00:10:00<br>
 
 [Kubernetes gerenciado - Azure Kubernetes Service - AKS - Parte 3](https://www.youtube.com/watch?v=L58JFgZrPrI) <br>
 [Conceitos de Azure Kubernetes Services (AKS) ](https://www.youtube.com/watch?v=T5b2XgFZXxA) <br>
