@@ -8,3 +8,4 @@
 [Azure Container Apps: Visão Geral e Primeiros Passos - Parte II](https://www.youtube.com/watch?v=Nr-SMa0zzMA) <br>
 [From Day Zero To Production with Azure Container Apps](https://www.youtube.com/watch?v=yAtMgufv7Aw) <br>
 [Azure Container Apps: Seus containers rodando sem o Kubernetes](https://www.youtube.com/watch?v=7D_BQyJc4dQ) <br>
+[Compreendendo o Azure Container Apps | DevOps Experience Set 24](https://www.youtube.com/watch?v=zcjQGDYWx_U) <br>
