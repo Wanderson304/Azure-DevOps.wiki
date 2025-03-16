@@ -8,8 +8,6 @@
 [Do Build ao Deploy de Containers no Azure Container Instances](https://www.youtube.com/watch?v=MaTmUlDALfk) <br>
 [Container sem infra com Azure Container instanace (ACI)](https://www.youtube.com/watch?v=oSXsBaneGv0) <br>
 
-[Azure Container Apps: Seus containers rodando sem o Kubernetes](https://www.youtube.com/watch?v=7D_BQyJc4dQ) <br>
-
 **Outros**
 
 [????]() <br>
