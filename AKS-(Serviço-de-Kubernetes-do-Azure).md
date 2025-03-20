@@ -1,7 +1,7 @@
 **AKS (Serviço de Kubernetes do Azure)**
 
 [Doc AKS](https://docs.microsoft.com/pt-br/azure/aks/intro-kubernetes) <br>
-[Doc Central de aprendizagem Kuberntes](https://azure.microsoft.com/pt-pt/resources/training-and-certifications/kubernetes) <br>
+[Doc Central de aprendizagem Kuberntes](https://azure.microsoft.com/pt-pt/resources/training-and-certifications/kubernetes) - [[BASE]] <br>
 
 Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 
