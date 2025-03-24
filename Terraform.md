@@ -29,4 +29,22 @@
 [Terraform - Do Básico ao Avançado](https://www.udemy.com/course/terraform-do-basico-ao-avancado/?srsltid=AfmBOorIwxfnGsPwi6q_oC1vWPXTiTnC01n5mVja2JG_ytl2sx5aBZKB) <br>
 [Terraform no Azure - Infraestrutura como Código e DevOps](https://www.udemy.com/course/terraformazure/?srsltid=AfmBOookeoRKnhRGLm9xDJ2Qfmm_fnPxOEUmT-ALreh13MIWj3cp-4fq) <br>
 
+**Outros**
+
+[Deploying Azure Virtual Desktop using Terraform](https://www.linkedin.com/pulse/deploying-azure-virtual-desktop-using-terraform-mafais-saheed-1f%3FtrackingId=hKi7UeN1RTSyMSPa2sOPBg%253D%253D/?trackingId=hKi7UeN1RTSyMSPa2sOPBg%3D%3D) <br>
+[How to Install Terraform on Windows with Azure PowerShell and Visual Studio Code extension. (Part 2)](https://www.linkedin.com/pulse/how-install-terraform-windows-azure-powershell-visual-mafais-saheed-zx4be/?trackingId=R%2B4zfaFPTG2GoX66DIuScA%3D%3D) <br>
+[Azure DevOps: Provision API Infrastructure using Terraform - Full Course](https://www.youtube.com/watch?v=Ff0DoAmpv6w) <br>
+
+[Site terraform ](https://www.terraform.io/) <br>
+[Site registry](https://registry.terraform.io/) <br>
+[Terraform on Azure documentation](https://docs.microsoft.com/en-us/azure/developer/terraform/) - Portal Azure <br>
+[Terraform on Azure documentation](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs) - Site Terraform <br>
+[Login no Azure CLI e e definir conta de uso no  terraform](https://docs.microsoft.com/pt-br/azure/developer/terraform/get-started-cloud-shell) <br>
+[Terraform](https://www.youtube.com/watch?v=NkdesnydTFo&list=PLt8D2V5latlEEtyrcBZ5uIB8Fc0R2d5KI) <br>
+[Terraform para Desenvolvedores: Como dominar a Cloud usando código](https://www.youtube.com/watch?v=UUSbQPyS5xs) <br>
+
+Siga para certificação [[Terraform Associate (003)]]
+
+**============================================================================**
+
 
