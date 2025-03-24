@@ -1,7 +1,7 @@
 **Certificação**
 
 Exame AZ-400: Designing and Implementing Microsoft DevOps Solutions <br>
-Certificação: Microsoft Certified: DevOps Engineer Expert <br>
+Certificação: Microsoft Certified DevOps Engineer Expert <br>
 
 [Detalhes do Exame](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-400/) <br>
 [Guia de estudo para o Exame AZ-400](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-400) <br>
