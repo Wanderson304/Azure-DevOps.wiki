@@ -43,8 +43,5 @@
 [Terraform](https://www.youtube.com/watch?v=NkdesnydTFo&list=PLt8D2V5latlEEtyrcBZ5uIB8Fc0R2d5KI) <br>
 [Terraform para Desenvolvedores: Como dominar a Cloud usando código](https://www.youtube.com/watch?v=UUSbQPyS5xs) <br>
 
-Siga para certificação [[Terraform Associate (003)]]
-
-**============================================================================**
-
-
+Siga para certificação [[Terraform Associate (003)]] <br>
+[Detalhes da certificação](https://developer.hashicorp.com/certifications/infrastructure-automation) <br>
