@@ -31,6 +31,7 @@ Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/
 1.8 - [Azure DevOps Project from Scratch | End to End Azure Project | Complete Azure DevOps Project](https://www.youtube.com/watch?v=wxsYA_NB8os) <br>
 2.0 - [Terraform no Azure - Infraestrutura como Código e DevOps](https://www.udemy.com/course/terraformazure/?utm_source=adwords-intl&utm_medium=udemyads&utm_campaign=LongTail_new_la.PT_cc.BR&utm_content=deal4584&utm_term=_._ag_118044111482_._kw__._ad_658167640796_._de_m_._dm__._pl__._ti_dsa-1131315795588_._li_1001773_._pd__._&gad_source=1&gclid=EAIaIQobChMI1r7mpIyHhAMVpldIAB3PjAu3EAAYAiAAEgKcX_D_BwE) <br>
 2.1 - [AZ-204T00-A: Developing Solutions for Microsoft Azure](https://learn.microsoft.com/en-us/training/courses/az-204t00) <br>
+2.2 - [Azure DevOps - Board, Repos, Pipeline,Test Plans e Artifacts](https://www.udemy.com/course/azuredevops-services/?utm_source=adwords&utm_medium=udemyads&utm_campaign=MX_FF-CONV_BR_Search-NB_DSA_Alpha_la.PT_Google&campaigntype=Search&portfolio=Brazil&language=PT&product=Course&test=&audience=DSA&topic=DevOps&priority=Alpha&funnel=Conversion&utm_content=&utm_term=_._ag_160282767490_._ad_706482888417_._kw__._de_c_._dm__._pl__._ti_dsa-2324911108780_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=Cj0KCQjw4v6-BhDuARIsALprm33JP_-DL_GLI9nzs9ofgfEHAzPlzBOakeWEylN2oGCtCNW5Uidi5MYaAgc0EALw_wcB&couponCode=2021PM25) <br>
 
 Siga para o Exame [AZ-400](https://github.com/Wanderson304/Azure-DevOps/wiki/Certifica%C3%A7%C3%A3o) <br>
 
