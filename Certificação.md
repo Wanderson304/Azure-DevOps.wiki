@@ -16,4 +16,4 @@ Certificação: Microsoft Certified: DevOps Engineer Expert <br>
 [AZ-400 : DevOps & Azure Exam Practice 2023](https://www.udemy.com/course/az-400-devops-azure-exam-practice-2023-j/?utm_source=adwords&utm_medium=udemyads&utm_campaign=Webindex_Catchall_la.EN_cc.BR&utm_term=_._ag_119370706961_._ad_658067503893_._kw__._de_c_._dm__._pl__._ti_dsa-391729818888_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=Cj0KCQiAoKeuBhCoARIsAB4WxteVfFoStZZ7B6kOoFwM-fvXPQA7MB3MgPsDHaF6uwRMv4nIScWLzvYaAsDeEALw_wcB) <br>
 [Vá para certificação](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-400/) <br>
 
-Siga para O [Exame AZ-400](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-400/) <br>
+Siga para o [Exame AZ-400](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-400/) <br>
