@@ -26,6 +26,7 @@ Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/
 1.3 - [MasterClass Azure DevOps | Testes Automatizados - Gratuito + Certificado](https://www.youtube.com/watch?v=TnT-I7gW_2E) <br>
 1.4 - [Azure DevOps: dicas, truques e novidades](https://www.youtube.com/watch?v=J8xXmC84lvI&list=PL1FNyHZz1VQEfSxPCrXh41E3DgHUI0BoP) <br>
 1.4 - [Como criar CI/CD com Azure Pipelines e Azure App Service](https://www.youtube.com/watch?v=obcpqS3L2x4) <br>
+1.4 - [Curso-Azure-DevOps - Curso de revisão](https://github.com/julioarruda/Curso-Azure-DevOps) <br>
 1.5 - [Introdução ao Azure DevOps](https://learn.microsoft.com/pt-br/training/paths/evolve-your-devops-practices/) <br>
 1.6 - [Como Integrar o Backstage com Azure Entra ID: Guia Definitivo para Dominar essa Habilidade!](https://www.youtube.com/watch?v=H_VM4AwUE7A) <br>
 1.6 - [Aprenda sobre Backstage com Azure DevOps: Dicas para Integração](https://www.youtube.com/watch?v=EHASBdTpEyE) <br>
