@@ -21,11 +21,15 @@ Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/
 0.3 - [Curso Azure DevOps - Parte 3](https://www.youtube.com/watch?v=8tyFhaBD0Nw&list=PLMFPOLE2cW1wc2MD_XLpE7kH_f6NMRvNr) - OK <br>
 
 1.1 - [Introdução ao Azure DevOps](https://www.youtube.com/watch?v=aYZs7J-5KtI) - OK<br>
+1.2 - [Azure Pipelines: Crie Builds Clássicos e YAML | Azure DevOps Mão na Massa](https://www.youtube.com/watch?v=NBguI2LK0xs) <br>
 1.2 - [Como funciona o Azure DevOps](https://www.youtube.com/watch?v=b8BVlK5HIJQ) - 00:30:00 <br>
 1.3 - [MasterClass Azure DevOps | Testes Automatizados - Gratuito + Certificado](https://www.youtube.com/watch?v=TnT-I7gW_2E) <br>
 1.4 - [Azure DevOps: dicas, truques e novidades](https://www.youtube.com/watch?v=J8xXmC84lvI&list=PL1FNyHZz1VQEfSxPCrXh41E3DgHUI0BoP) <br>
 1.4 - [Como criar CI/CD com Azure Pipelines e Azure App Service](https://www.youtube.com/watch?v=obcpqS3L2x4) <br>
 1.5 - [Introdução ao Azure DevOps](https://learn.microsoft.com/pt-br/training/paths/evolve-your-devops-practices/) <br>
+1.6 - [Como Integrar o Backstage com Azure Entra ID: Guia Definitivo para Dominar essa Habilidade!](https://www.youtube.com/watch?v=H_VM4AwUE7A) <br>
+1.6 - [Aprenda sobre Backstage com Azure DevOps: Dicas para Integração](https://www.youtube.com/watch?v=EHASBdTpEyE) <br>
+
 1.6 - [How to Create a CI/CD PIPELINE in Azure Devops Using Azure Pipelines! (CI/CD YAML Tutorial)](https://www.youtube.com/watch?v=0qANFAN2HPw) <br>
 1.7 - [Azure CI CD Pipeline Project | End to End Azure Project | CI CD on Azure | End to End Azure DevOps](https://www.youtube.com/watch?v=OyZKpEAYDBs) <br>
 1.8 - [Azure DevOps Project from Scratch | End to End Azure Project | Complete Azure DevOps Project](https://www.youtube.com/watch?v=wxsYA_NB8os) <br>
