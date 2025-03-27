@@ -22,7 +22,7 @@ Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/
 
 1.1 - [Introdução ao Azure DevOps](https://www.youtube.com/watch?v=aYZs7J-5KtI) - OK<br>
 1.2 - [Azure Pipelines: Crie Builds Clássicos e YAML | Azure DevOps Mão na Massa](https://www.youtube.com/watch?v=NBguI2LK0xs) <br>
-1.2 - [Como funciona o Azure DevOps](https://www.youtube.com/watch?v=b8BVlK5HIJQ) - 00:37:00 <br>
+1.2 - [Como funciona o Azure DevOps](https://www.youtube.com/watch?v=b8BVlK5HIJQ) - 00:40:00 <br>
 1.3 - [MasterClass Azure DevOps | Testes Automatizados - Gratuito + Certificado](https://www.youtube.com/watch?v=TnT-I7gW_2E) <br>
 1.4 - [Azure DevOps: dicas, truques e novidades](https://www.youtube.com/watch?v=J8xXmC84lvI&list=PL1FNyHZz1VQEfSxPCrXh41E3DgHUI0BoP) <br>
 1.4 - [Como criar CI/CD com Azure Pipelines e Azure App Service](https://www.youtube.com/watch?v=obcpqS3L2x4) <br>
