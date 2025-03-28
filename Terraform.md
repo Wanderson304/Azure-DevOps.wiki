@@ -48,5 +48,5 @@ Siga para certificação [[Terraform Associate (003)]] <br>
 
 **Erros cronológicos**
 
-[subscription_id is a required provider property’ Error in Terraform](https://thomasthornton.cloud/2024/09/23/quick-fix-resolving-the-subscription_id-is-a-required-provider-property-error-in-terraform/) <br>
+[Erro: subscription_id is a required provider property’ Error in Terraform](https://thomasthornton.cloud/2024/09/23/quick-fix-resolving-the-subscription_id-is-a-required-provider-property-error-in-terraform/) <br>
 
