@@ -20,7 +20,7 @@
 [How to create Azure VM using Terraform | DevOps Series](https://www.youtube.com/watch?v=J4-F0RQB_CY) - OK<br>
 
 [CI/CD com Terraform e Azure Devops](https://www.youtube.com/watch?v=TBNW9spIyRM) - OK<br>
-[Terraform: O que um dev precisa saber. Do zero ao deploy na Azure](https://www.youtube.com/watch?v=Jc7j6Saon1I) - 01:05:00 <br>
+[Terraform: O que um dev precisa saber. Do zero ao deploy na Azure](https://www.youtube.com/watch?v=Jc7j6Saon1I) - 01:12:00 <br>
 [Primeiros passos com Terraform no Azure](https://www.youtube.com/watch?v=YlY9WMURc50) <br>
 [Como trabalhar com Terraform: Do Zero à Automação](https://www.youtube.com/watch?v=FzSNdDH6CWQ) <br>
 
