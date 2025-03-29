@@ -6,7 +6,6 @@
 [Github hashicorp Exempo e Script](https://github.com/hashicorp/terraform-provider-azurerm) <br>
 [Brainboard](https://app.brainboard.co/?) - [[Criação de código com blocos]]<br>
 
-
 [[FERRAMENTA]] - [Instale o Terraform no CentOS 8/Rocky Linux 8](https://computingforgeeks.com/how-to-install-terraform-on-centos-linux/) <br>
 [[FERRAMENTA]] - [PowerShell on RHEL / CentOS 8/7](https://computingforgeeks.com/how-to-install-powershell-on-rhel-centos/) <br>
 [[FERRAMENTA]] - [How to Configure Terraform](https://docs.digitalocean.com/reference/terraform/getting-started/) - [[Ignorar a parte de da Cloud DigitalOcean]] <br>
@@ -31,7 +30,6 @@
 
 **Outros**
 
-[Deploying Azure Virtual Desktop using Terraform](https://www.linkedin.com/pulse/deploying-azure-virtual-desktop-using-terraform-mafais-saheed-1f%3FtrackingId=hKi7UeN1RTSyMSPa2sOPBg%253D%253D/?trackingId=hKi7UeN1RTSyMSPa2sOPBg%3D%3D) <br>
 [How to Install Terraform on Windows with Azure PowerShell and Visual Studio Code extension. (Part 2)](https://www.linkedin.com/pulse/how-install-terraform-windows-azure-powershell-visual-mafais-saheed-zx4be/?trackingId=R%2B4zfaFPTG2GoX66DIuScA%3D%3D) <br>
 [Azure DevOps: Provision API Infrastructure using Terraform - Full Course](https://www.youtube.com/watch?v=Ff0DoAmpv6w) <br>
 
