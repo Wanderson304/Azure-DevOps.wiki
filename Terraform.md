@@ -46,3 +46,11 @@ Siga para certificação [[Terraform Associate (003)]] <br>
 
 [Erro: subscription_id is a required provider property’ Error in Terraform](https://thomasthornton.cloud/2024/09/23/quick-fix-resolving-the-subscription_id-is-a-required-provider-property-error-in-terraform/) <br>
 
+Comandos do dia a dia <br>
+
+- terraform init  - Iniciar a estrutura do terraform
+- terraform apply - Aplica as configurações
+- terraform plan - Mostra as configurações
+- terraform show - Mostra as configurações
+- terraform destroy - Destroi as configurações
+
