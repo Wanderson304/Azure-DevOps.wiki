@@ -21,7 +21,7 @@
 [CI/CD com Terraform e Azure Devops](https://www.youtube.com/watch?v=TBNW9spIyRM) - OK<br>
 [Terraform: O que um dev precisa saber. Do zero ao deploy na Azure](https://www.youtube.com/watch?v=Jc7j6Saon1I) - OK <br>
 [Primeiros passos com Terraform no Azure](https://www.youtube.com/watch?v=YlY9WMURc50) - OK <br>
-[Como trabalhar com Terraform: Do Zero à Automação](https://www.youtube.com/watch?v=FzSNdDH6CWQ) - ... br>
+[Como trabalhar com Terraform: Do Zero à Automação](https://www.youtube.com/watch?v=FzSNdDH6CWQ) - ... <br>
 [Como utilizar Terraform e Jenkins juntos](https://www.youtube.com/watch?v=C22hV2mol-Q) <br>
 
 [Terraform - Do Básico ao Avançado](https://www.udemy.com/course/terraform-do-basico-ao-avancado/?srsltid=AfmBOorIwxfnGsPwi6q_oC1vWPXTiTnC01n5mVja2JG_ytl2sx5aBZKB) <br>
