@@ -6,6 +6,8 @@
 [Github hashicorp Exempo e Script](https://github.com/hashicorp/terraform-provider-azurerm) <br>
 [Brainboard](https://app.brainboard.co/?) - [[Criação de código com blocos]]<br>
 
+Associado a [DevOps-Geral](https://github.com/Wanderson304/DevOps-Geral/wiki/0.-Treinamentos) <br>
+
 [[FERRAMENTA]] - [Instale o Terraform no CentOS 8/Rocky Linux 8](https://computingforgeeks.com/how-to-install-terraform-on-centos-linux/) <br>
 [[FERRAMENTA]] - [PowerShell on RHEL / CentOS 8/7](https://computingforgeeks.com/how-to-install-powershell-on-rhel-centos/) <br>
 [[FERRAMENTA]] - [How to Configure Terraform](https://docs.digitalocean.com/reference/terraform/getting-started/) - [[Ignorar a parte de da Cloud DigitalOcean]] <br>
