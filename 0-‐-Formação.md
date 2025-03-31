@@ -38,11 +38,12 @@ Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/
 2.1 - [AZ-204T00-A: Developing Solutions for Microsoft Azure](https://learn.microsoft.com/en-us/training/courses/az-204t00) <br>
 2.2 - [Azure DevOps - Board, Repos, Pipeline,Test Plans e Artifacts](https://www.udemy.com/course/azuredevops-services/?utm_source=adwords&utm_medium=udemyads&utm_campaign=MX_FF-CONV_BR_Search-NB_DSA_Alpha_la.PT_Google&campaigntype=Search&portfolio=Brazil&language=PT&product=Course&test=&audience=DSA&topic=DevOps&priority=Alpha&funnel=Conversion&utm_content=&utm_term=_._ag_160282767490_._ad_706482888417_._kw__._de_c_._dm__._pl__._ti_dsa-2324911108780_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=Cj0KCQjw4v6-BhDuARIsALprm33JP_-DL_GLI9nzs9ofgfEHAzPlzBOakeWEylN2oGCtCNW5Uidi5MYaAgc0EALw_wcB&couponCode=2021PM25) <br>
 
-Siga para o Exame [AZ-400](https://github.com/Wanderson304/Azure-DevOps/wiki/Certifica%C3%A7%C3%A3o) <br>
-
 2.1 - [Treinamento para Engenheiros de DevOps](https://learn.microsoft.com/pt-br/training/career-paths/devops-engineer) <br>
 2.2 - [Azure Pipelines - CI/CD, Docker e Kubernetes no Azure DevOps](https://www.udemy.com/course/azurepipelines/) <br>
 3 - [Azure DevOps - Integração Contínua e Entrega Contínua](https://www.udemy.com/course/azuredevops/) <br>
+
+Siga para o Exame [AZ-400](https://github.com/Wanderson304/Azure-DevOps/wiki/Certifica%C3%A7%C3%A3o) <br>
+
 4 - [Azure Boards : Gerenciamento de Projetos com Azure DevOps](https://www.udemy.com/course/azureboards/) <br>
 5 - [Learn Terraform v0.13 v0.14 v0.15 on Azure DevOps Automation](https://www.udemy.com/course/infrastructure-as-code-in-terraform-azure-devops-on-azure/) <br>
 6 - [Azure DevOps com AWS Elastic Beanstalk](https://blog.cloudopian.com/blog/azure-devops-with-aws-elastic-beanstalk/) <br>
