@@ -9,3 +9,4 @@
 [From Day Zero To Production with Azure Container Apps](https://www.youtube.com/watch?v=yAtMgufv7Aw) <br>
 [Azure Container Apps: Seus containers rodando sem o Kubernetes](https://www.youtube.com/watch?v=7D_BQyJc4dQ) <br>
 [Compreendendo o Azure Container Apps | DevOps Experience Set 24](https://www.youtube.com/watch?v=zcjQGDYWx_U) <br>
+[Azure Container Apps: intro and deep dive](https://www.udemy.com/course/azure-container-apps/?couponCode=2021PM25) <br>
