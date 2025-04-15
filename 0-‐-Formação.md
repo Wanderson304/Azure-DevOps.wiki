@@ -42,8 +42,7 @@ Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/
 2.1 - [Treinamento para Engenheiros de DevOps](https://learn.microsoft.com/pt-br/training/career-paths/devops-engineer) <br>
 2.2 - [Azure Pipelines - CI/CD, Docker e Kubernetes no Azure DevOps](https://www.udemy.com/course/azurepipelines/) <br>
 3 - [Azure DevOps - Integração Contínua e Entrega Contínua](https://www.udemy.com/course/azuredevops/) <br>
-
-Siga para o Exame [AZ-400](https://github.com/Wanderson304/Azure-DevOps/wiki/Certifica%C3%A7%C3%A3o) <br>
+4.0 - [AZ-400 TFTEC](https://portal.tftecprime.com.br/m/lessons/programa-de-certificacao-az400) <br>
 
 4 - [Azure Boards : Gerenciamento de Projetos com Azure DevOps](https://www.udemy.com/course/azureboards/) <br>
 5 - [Learn Terraform v0.13 v0.14 v0.15 on Azure DevOps Automation](https://www.udemy.com/course/infrastructure-as-code-in-terraform-azure-devops-on-azure/) <br>
