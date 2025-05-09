@@ -1,4 +1,3 @@
-
 **Formação**
 
 [Doc Azure DevOps - Início](https://learn.microsoft.com/pt-br/azure/devops/user-guide/what-is-azure-devops?toc=%2Fazure%2Fdevops%2Fget-started%2Ftoc.json&view=azure-devops) - [[Guia inicio]]<br>
@@ -25,7 +24,7 @@ Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/
 1.2 - [Azure Pipelines: Crie Builds Clássicos e YAML | Azure DevOps Mão na Massa](https://www.youtube.com/watch?v=NBguI2LK0xs) - [[BASE]] - OK<br>
 1.2 - [Como funciona o Azure DevOps](https://www.youtube.com/watch?v=b8BVlK5HIJQ) - OK <br>
 
-1.4 - [Criando nossa primeira pipeline de build na Azure Devops](https://www.youtube.com/watch?v=cTRg8p8QCOk) - ... <br>
+1.4 - [Criando nossa primeira pipeline de build na Azure Devops](https://www.youtube.com/watch?v=cTRg8p8QCOk) - OK <br>
 1.4 - [Azure DevOps: dicas, truques e novidades](https://www.youtube.com/watch?v=J8xXmC84lvI&list=PL1FNyHZz1VQEfSxPCrXh41E3DgHUI0BoP) - Aula 01 - 00:30:00 <br>
 1.4 - [Como criar CI/CD com Azure Pipelines e Azure App Service](https://www.youtube.com/watch?v=obcpqS3L2x4) - OK<br>
 1.4 - [Curso-Azure-DevOps - Curso de revisão](https://github.com/julioarruda/Curso-Azure-DevOps) - ... <br>
