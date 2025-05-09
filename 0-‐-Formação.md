@@ -25,7 +25,7 @@ Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/
 1.2 - [Como funciona o Azure DevOps](https://www.youtube.com/watch?v=b8BVlK5HIJQ) - OK <br>
 
 1.4 - [Criando nossa primeira pipeline de build na Azure Devops](https://www.youtube.com/watch?v=cTRg8p8QCOk) - OK <br>
-1.4 - [Azure DevOps: dicas, truques e novidades](https://www.youtube.com/watch?v=J8xXmC84lvI&list=PL1FNyHZz1VQEfSxPCrXh41E3DgHUI0BoP) - Aula 01 - 00:30:00 <br>
+1.4 - [Azure DevOps: dicas, truques e novidades](https://www.youtube.com/watch?v=J8xXmC84lvI&list=PL1FNyHZz1VQEfSxPCrXh41E3DgHUI0BoP) - Aula 01 - 00:40:00 <br>
 1.4 - [Como criar CI/CD com Azure Pipelines e Azure App Service](https://www.youtube.com/watch?v=obcpqS3L2x4) - OK<br>
 1.4 - [Curso-Azure-DevOps - Curso de revisão](https://github.com/julioarruda/Curso-Azure-DevOps) - ... <br>
 1.5 - [Introdução ao Azure DevOps](https://learn.microsoft.com/pt-br/training/paths/evolve-your-devops-practices/) <br>
@@ -60,6 +60,6 @@ Siga para certificação [AZ-400]() <br>
 0 - [Azure Devops](https://www.youtube.com/watch?v=x8jGCPlp8N8&list=PLU3UD_RM_1AZLs5iiopDXeEZQGOINWgoa) <br>
 1 - [AZURE DEVOPS ](https://www.youtube.com/watch?v=Ky0CT5XwuTY&list=PLT1MbqkRlIkE-1G-khGMulUDoJBUuqPwY) <br>
 2 - [Azure na Prática Gratuito](https://www.youtube.com/watch?v=6KuoTg1Ojtw) <br>
-3 - [Azure DevOps: organização, dicas, truques e novidades](https://www.youtube.com/watch?v=J8xXmC84lvI&list=PL1FNyHZz1VQEfSxPCrXh41E3DgHUI0BoP) <br>
+3 - [Azure DevOps: organização, dicas, truques e novidades](https://www.youtube.com/watch?v=J8xXmC84lvI&list=PL1FNyHZz1VQEfSxPCrXh41E3DgHUI0BoP) - [[TOP]] <br>
 
 [[Obs:]] [[somar Azure DevOps + Terraform e se tornar especialista em DevOps na cloud Azure]] <br>
