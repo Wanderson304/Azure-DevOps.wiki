@@ -60,5 +60,6 @@ Siga para certificação [AZ-400]() <br>
 0 - [Azure Devops](https://www.youtube.com/watch?v=x8jGCPlp8N8&list=PLU3UD_RM_1AZLs5iiopDXeEZQGOINWgoa) <br>
 1 - [AZURE DEVOPS ](https://www.youtube.com/watch?v=Ky0CT5XwuTY&list=PLT1MbqkRlIkE-1G-khGMulUDoJBUuqPwY) <br>
 2 - [Azure na Prática Gratuito](https://www.youtube.com/watch?v=6KuoTg1Ojtw) <br>
+3 - [Azure DevOps: organização, dicas, truques e novidades](https://www.youtube.com/watch?v=J8xXmC84lvI&list=PL1FNyHZz1VQEfSxPCrXh41E3DgHUI0BoP) <br>
 
 [[Obs:]] [[somar Azure DevOps + Terraform e se tornar especialista em DevOps na cloud Azure]] <br>
