@@ -29,7 +29,7 @@ Associado a [DevOps-Geral](https://github.com/Wanderson304/DevOps-Geral/wiki/0.-
 
 [Terraforme TFTEC](https://portal.tftecprime.com.br/m/lessons/terrafom-associate-1694628491755) <br>
 [Terraform - Do Básico ao Avançado](https://www.udemy.com/course/terraform-do-basico-ao-avancado/?srsltid=AfmBOorIwxfnGsPwi6q_oC1vWPXTiTnC01n5mVja2JG_ytl2sx5aBZKB) <br>
-[Terraform no Azure - Infraestrutura como Código e DevOps](https://www.udemy.com/course/terraformazure/?utm_source=adwords-intl&utm_medium=udemyads&utm_campaign=LongTail_new_la.PT_cc.BR&utm_content=deal4584&utm_term=_._ag_118044111482_._kw__._ad_658167640796_._de_m_._dm__._pl__._ti_dsa-1131315795588_._li_1001773_._pd__._&gad_source=1&gclid=EAIaIQobChMI1r7mpIyHhAMVpldIAB3PjAu3EAAYAiAAEgKcX_D_BwE) <br>
+
 
 **Outros**
 
