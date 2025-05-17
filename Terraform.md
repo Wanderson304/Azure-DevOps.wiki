@@ -30,6 +30,11 @@ Associado a [DevOps-Geral](https://github.com/Wanderson304/DevOps-Geral/wiki/0.-
 [Terraforme TFTEC](https://portal.tftecprime.com.br/m/lessons/terrafom-associate-1694628491755) <br>
 [Terraform - Do Básico ao Avançado](https://www.udemy.com/course/terraform-do-basico-ao-avancado/?srsltid=AfmBOorIwxfnGsPwi6q_oC1vWPXTiTnC01n5mVja2JG_ytl2sx5aBZKB) <br>
 
+**Segurança**
+
+[Utilizar Terraform e Jenkins juntos](https://www.youtube.com/watch?v=C22hV2mol-Q) <br>
+[Gerenciando o estado do Terraform – Melhores práticas e exemplos](https://spacelift.io/blog/terraform-state) <br>
+[Um guia para o arquivo de estado do](https://www.env0.com/blog/a-guide-to-the-terraform-state-file) <br>
 
 **Outros**
 
