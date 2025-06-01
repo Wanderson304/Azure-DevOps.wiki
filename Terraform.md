@@ -48,6 +48,7 @@ Associado a [DevOps-Geral](https://github.com/Wanderson304/DevOps-Geral/wiki/0.-
 [Login no Azure CLI e e definir conta de uso no  terraform](https://docs.microsoft.com/pt-br/azure/developer/terraform/get-started-cloud-shell) <br>
 [Terraform](https://www.youtube.com/watch?v=NkdesnydTFo&list=PLt8D2V5latlEEtyrcBZ5uIB8Fc0R2d5KI) <br>
 [Terraform para Desenvolvedores: Como dominar a Cloud usando código](https://www.youtube.com/watch?v=UUSbQPyS5xs) <br>
+[Vários modelos prontos de arquivos](https://gitlab.com/terraform-basico-ao-avancado) - [[TOP]] <br>
 
 Siga para certificação [[Terraform Associate (003)]] <br>
 [Detalhes da certificação](https://developer.hashicorp.com/certifications/infrastructure-automation) <br>
