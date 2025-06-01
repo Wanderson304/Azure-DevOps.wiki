@@ -32,6 +32,7 @@ Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/
 1.5 - [Introdução ao Azure DevOps](https://learn.microsoft.com/pt-br/training/paths/evolve-your-devops-practices/) <br>
 1.6 - [Como Integrar o Backstage com Azure Entra ID: Guia Definitivo para Dominar essa Habilidade!](https://www.youtube.com/watch?v=H_VM4AwUE7A) <br>
 1.6 - [Aprenda sobre Backstage com Azure DevOps: Dicas para Integração](https://www.youtube.com/watch?v=EHASBdTpEyE) <br>
+1.7 - [AZ-400 TFTEC](https://portal.tftecprime.com.br/m/lessons/programa-de-certificacao-az400) <br>
 
 1.6 - [How to Create a CI/CD PIPELINE in Azure Devops Using Azure Pipelines! (CI/CD YAML Tutorial)](https://www.youtube.com/watch?v=0qANFAN2HPw) <br>
 1.7 - [Azure CI CD Pipeline Project | End to End Azure Project | CI CD on Azure | End to End Azure DevOps](https://www.youtube.com/watch?v=OyZKpEAYDBs) <br>
@@ -43,7 +44,6 @@ Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/
 2.1 - [Treinamento para Engenheiros de DevOps](https://learn.microsoft.com/pt-br/training/career-paths/devops-engineer) <br>
 2.2 - [Azure Pipelines - CI/CD, Docker e Kubernetes no Azure DevOps](https://www.udemy.com/course/azurepipelines/) <br>
 3 - [Azure DevOps - Integração Contínua e Entrega Contínua](https://www.udemy.com/course/azuredevops/) <br>
-4.0 - [AZ-400 TFTEC](https://portal.tftecprime.com.br/m/lessons/programa-de-certificacao-az400) <br>
 
 4 - [Azure Boards : Gerenciamento de Projetos com Azure DevOps](https://www.udemy.com/course/azureboards/) <br>
 5 - [Learn Terraform v0.13 v0.14 v0.15 on Azure DevOps Automation](https://www.udemy.com/course/infrastructure-as-code-in-terraform-azure-devops-on-azure/) <br>
