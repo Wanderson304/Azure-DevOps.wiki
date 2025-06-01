@@ -5,6 +5,7 @@
 [Doc Azure DevOps Labs](https://azuredevopslabs.com/) <br>
 [aZURE dEVoPS gENERATOR](https://azuredevopsdemogenerator.azurewebsites.net/) <br>
 [GitHub Actions Runner Images](https://github.com/actions/runner-images) - Imagem disponíveis no Azure DevOps <br>
+[Curso-Azure-DevOps - Curso de revisão](https://github.com/julioarruda/Curso-Azure-DevOps) - [[BASE]] <br>
 
 **Obs:** [[use a conta da faculdade uninove para acessar o Portal Azure DevOps]] <br>
 
