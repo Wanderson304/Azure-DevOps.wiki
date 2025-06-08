@@ -9,7 +9,7 @@ Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki/00-%E2%
 [Kubernetes gerenciado - Azure Kubernetes Service - AKS - Parte 3](https://www.youtube.com/watch?v=L58JFgZrPrI) - OK <br>
 [Azure na Prática Gratuito #6 - Kubernetes na Nuvem](https://www.youtube.com/watch?v=Qwy4lNIicfo) <br>
 [Conceitos de Azure Kubernetes Services (AKS) ](https://www.youtube.com/watch?v=T5b2XgFZXxA) - OK <br>
-[[Live | DevOps Nights #7] AKS: Networking avançado e melhores práticas](https://www.youtube.com/watch?v=2dyNh8gVenE) - 00:40:00 <br>
+[[Live | DevOps Nights #7] AKS: Networking avançado e melhores práticas](https://www.youtube.com/watch?v=2dyNh8gVenE) - 00:50:00 <br>
 [Terraform e AKS: Como criar o seu cluster Kubernetes de forma rápida'](https://www.youtube.com/watch?v=fDo-TmvpwbM) <br>
 [Como executar containers com serviços Azure](https://www.youtube.com/watch?v=hn9kmGSWJUQ) <br>
 [AKS Azure - TFTEC](https://portal.tftecprime.com.br/m/lessons/curso-aks) <br>
