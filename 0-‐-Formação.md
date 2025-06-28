@@ -28,11 +28,12 @@ Associado a [Azure PowerShell](https://github.com/Wanderson304/Azure-Geral/wiki/
 1.4 - [Criando nossa primeira pipeline de build na Azure Devops](https://www.youtube.com/watch?v=cTRg8p8QCOk) - OK <br>
 1.4 - [Azure DevOps: dicas, truques e novidades](https://www.youtube.com/watch?v=J8xXmC84lvI&list=PL1FNyHZz1VQEfSxPCrXh41E3DgHUI0BoP) - [[BASE]] - OK<br>
 1.4 - [Como criar CI/CD com Azure Pipelines e Azure App Service](https://www.youtube.com/watch?v=obcpqS3L2x4) - OK <br>
-1.4 - [Curso-Azure-DevOps - Curso de revisão](https://github.com/julioarruda/Curso-Azure-DevOps) / Agentes de Build e Release / Aula 4 - ... <br>
+1.4 - [Curso-Azure-DevOps - Curso de revisão](https://github.com/julioarruda/Curso-Azure-DevOps) - [[BASE]] - OK <br>
+1.4 - [AZ-400 TFTEC](https://portal.tftecprime.com.br/m/lessons/programa-de-certificacao-az400) - ... <br>
 1.5 - [Introdução ao Azure DevOps](https://learn.microsoft.com/pt-br/training/paths/evolve-your-devops-practices/) <br>
 1.6 - [Como Integrar o Backstage com Azure Entra ID: Guia Definitivo para Dominar essa Habilidade!](https://www.youtube.com/watch?v=H_VM4AwUE7A) <br>
 1.6 - [Aprenda sobre Backstage com Azure DevOps: Dicas para Integração](https://www.youtube.com/watch?v=EHASBdTpEyE) <br>
-1.7 - [AZ-400 TFTEC](https://portal.tftecprime.com.br/m/lessons/programa-de-certificacao-az400) <br>
+
 
 1.6 - [How to Create a CI/CD PIPELINE in Azure Devops Using Azure Pipelines! (CI/CD YAML Tutorial)](https://www.youtube.com/watch?v=0qANFAN2HPw) <br>
 1.7 - [Azure CI CD Pipeline Project | End to End Azure Project | CI CD on Azure | End to End Azure DevOps](https://www.youtube.com/watch?v=OyZKpEAYDBs) <br>
